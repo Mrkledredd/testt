@@ -1,16 +1,37 @@
 {
-  "mod_elements": [],
+  "mod_elements": [
+    {
+      "name": "Bb",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bb",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/test/models/item/bb.json",
+          "src/main/resources/data/test/loot_tables/blocks/bb.json",
+          "src/main/resources/assets/test/models/block/bb.json",
+          "src/main/resources/assets/test/blockstates/bb.json",
+          "src/main/java/net/mcreator/test/block/BbBlock.java"
+        ]
+      }
+    }
+  ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {},
   "tab_element_order": {},
   "language_map": {
-    "en_us": {}
+    "en_us": {
+      "block.test.bb": "Bb"
+    }
   },
   "metadata": {
     "files": [
-      "src/main/resources/META-INF/mods.toml",
+      "src/main/java/net/mcreator/test/init/TestModBlocks.java",
+      "src/main/java/net/mcreator/test/init/TestModItems.java",
       "src/main/java/net/mcreator/test/TestMod.java",
+      "src/main/resources/META-INF/mods.toml",
       "src/main/resources/pack.mcmeta"
     ]
   },
