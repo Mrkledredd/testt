@@ -1,14 +1,35 @@
 {
-  "mod_elements": [],
+  "mod_elements": [
+    {
+      "name": "Testlox",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "testlox",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/test/block/TestloxBlock.java",
+          "src/main/resources/assets/test/blockstates/testlox.json",
+          "src/main/resources/assets/test/models/item/testlox.json",
+          "src/main/resources/assets/test/models/block/testlox.json",
+          "src/main/resources/data/test/loot_tables/blocks/testlox.json"
+        ]
+      }
+    }
+  ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {},
   "tab_element_order": {},
   "language_map": {
-    "en_us": {}
+    "en_us": {
+      "block.test.testlox": "Testlox"
+    }
   },
   "metadata": {
     "files": [
+      "src/main/java/net/mcreator/test/init/TestModBlocks.java",
+      "src/main/java/net/mcreator/test/init/TestModItems.java",
       "src/main/resources/META-INF/mods.toml",
       "src/main/java/net/mcreator/test/TestMod.java",
       "src/main/resources/pack.mcmeta"
