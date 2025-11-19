@@ -16,8 +16,10 @@ import net.mcreator.test.TestMod;
 public class TestModItems {
 	public static final DeferredRegister<Item> REGISTRY = DeferredRegister.create(ForgeRegistries.ITEMS, TestMod.MODID);
 	public static final RegistryObject<Item> BB;
+	public static final RegistryObject<Item> TESTLOX;
 	static {
 		BB = block(TestModBlocks.BB);
+		TESTLOX = block(TestModBlocks.TESTLOX);
 	}
 
 	// Start of user code block custom items
